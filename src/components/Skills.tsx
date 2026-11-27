@@ -9,7 +9,7 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
         <text x="50%" y="58%" dominantBaseline="middle" textAnchor="middle" fill="#EFE6DE" fontSize="16" fontWeight="700" fontFamily="monospace">Py</text>
       </svg>
     ),
@@ -20,7 +20,7 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
         <text x="50%" y="58%" dominantBaseline="middle" textAnchor="middle" fill="#EFE6DE" fontSize="13" fontWeight="700" fontFamily="monospace">TS</text>
       </svg>
     ),
@@ -31,7 +31,7 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
         <text x="50%" y="58%" dominantBaseline="middle" textAnchor="middle" fill="#EFE6DE" fontSize="10" fontWeight="700" fontFamily="monospace">Next</text>
       </svg>
     ),
@@ -42,11 +42,11 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <circle cx="20" cy="20" r="7" stroke="#EFE6DE" strokeWidth="2"/>
-        <line x1="20" y1="6" x2="20" y2="34" stroke="#EFE6DE" strokeWidth="1.5"/>
-        <line x1="6" y1="20" x2="34" y2="20" stroke="#EFE6DE" strokeWidth="1.5"/>
-        <ellipse cx="20" cy="20" rx="13" ry="7" stroke="#EFE6DE" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <circle cx="20" cy="20" r="7" stroke="#EFE6DE" strokeWidth="2" />
+        <line x1="20" y1="6" x2="20" y2="34" stroke="#EFE6DE" strokeWidth="1.5" />
+        <line x1="6" y1="20" x2="34" y2="20" stroke="#EFE6DE" strokeWidth="1.5" />
+        <ellipse cx="20" cy="20" rx="13" ry="7" stroke="#EFE6DE" strokeWidth="1.5" />
       </svg>
     ),
     name: "React",
@@ -56,7 +56,7 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
         <text x="50%" y="58%" dominantBaseline="middle" textAnchor="middle" fill="#EFE6DE" fontSize="10" fontWeight="700" fontFamily="monospace">API</text>
       </svg>
     ),
@@ -67,10 +67,10 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <rect x="10" y="10" width="20" height="20" rx="3" stroke="#EFE6DE" strokeWidth="1.5"/>
-        <line x1="10" y1="17" x2="30" y2="17" stroke="#EFE6DE" strokeWidth="1.2"/>
-        <line x1="10" y1="24" x2="30" y2="24" stroke="#EFE6DE" strokeWidth="1.2"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <rect x="10" y="10" width="20" height="20" rx="3" stroke="#EFE6DE" strokeWidth="1.5" />
+        <line x1="10" y1="17" x2="30" y2="17" stroke="#EFE6DE" strokeWidth="1.2" />
+        <line x1="10" y1="24" x2="30" y2="24" stroke="#EFE6DE" strokeWidth="1.2" />
       </svg>
     ),
     name: "PostgreSQL",
@@ -80,9 +80,9 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <path d="M10 28 L20 12 L30 28" stroke="#EFE6DE" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-        <line x1="13" y1="23" x2="27" y2="23" stroke="#EFE6DE" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <path d="M10 28 L20 12 L30 28" stroke="#EFE6DE" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <line x1="13" y1="23" x2="27" y2="23" stroke="#EFE6DE" strokeWidth="1.5" />
       </svg>
     ),
     name: "Scikit-learn",
@@ -92,10 +92,10 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <rect x="8" y="22" width="5" height="10" rx="1" fill="#EFE6DE"/>
-        <rect x="17" y="14" width="5" height="18" rx="1" fill="#EFE6DE" opacity="0.75"/>
-        <rect x="26" y="8" width="5" height="24" rx="1" fill="#EFE6DE" opacity="0.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <rect x="8" y="22" width="5" height="10" rx="1" fill="#EFE6DE" />
+        <rect x="17" y="14" width="5" height="18" rx="1" fill="#EFE6DE" opacity="0.75" />
+        <rect x="26" y="8" width="5" height="24" rx="1" fill="#EFE6DE" opacity="0.5" />
       </svg>
     ),
     name: "Data Analytics",
@@ -105,8 +105,8 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <path d="M8 32 L8 12 L20 20 L32 8 L32 32" stroke="#EFE6DE" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <path d="M8 32 L8 12 L20 20 L32 8 L32 32" stroke="#EFE6DE" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     ),
     name: "Docker",
@@ -116,12 +116,12 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <circle cx="20" cy="14" r="4" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <circle cx="10" cy="28" r="4" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <circle cx="30" cy="28" r="4" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <line x1="20" y1="18" x2="10" y2="24" stroke="#EFE6DE" strokeWidth="1.5"/>
-        <line x1="20" y1="18" x2="30" y2="24" stroke="#EFE6DE" strokeWidth="1.5"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <circle cx="20" cy="14" r="4" stroke="#EFE6DE" strokeWidth="1.8" />
+        <circle cx="10" cy="28" r="4" stroke="#EFE6DE" strokeWidth="1.8" />
+        <circle cx="30" cy="28" r="4" stroke="#EFE6DE" strokeWidth="1.8" />
+        <line x1="20" y1="18" x2="10" y2="24" stroke="#EFE6DE" strokeWidth="1.5" />
+        <line x1="20" y1="18" x2="30" y2="24" stroke="#EFE6DE" strokeWidth="1.5" />
       </svg>
     ),
     name: "Git & GitHub",
@@ -131,9 +131,9 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <path d="M12 20 Q20 10 28 20 Q20 30 12 20Z" stroke="#EFE6DE" strokeWidth="1.8" fill="none"/>
-        <circle cx="20" cy="20" r="3" fill="#EFE6DE"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <path d="M12 20 Q20 10 28 20 Q20 30 12 20Z" stroke="#EFE6DE" strokeWidth="1.8" fill="none" />
+        <circle cx="20" cy="20" r="3" fill="#EFE6DE" />
       </svg>
     ),
     name: "Redis",
@@ -143,11 +143,11 @@ const skillCards = [
   {
     icon: (
       <svg viewBox="0 0 40 40" fill="none" className="w-9 h-9">
-        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5"/>
-        <rect x="9" y="9" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <rect x="21" y="9" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <rect x="9" y="21" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8"/>
-        <rect x="21" y="21" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8"/>
+        <rect x="2" y="2" width="36" height="36" rx="6" fill="rgba(239,230,222,0.1)" stroke="rgba(239,230,222,0.35)" strokeWidth="1.5" />
+        <rect x="9" y="9" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8" />
+        <rect x="21" y="9" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8" />
+        <rect x="9" y="21" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8" />
+        <rect x="21" y="21" width="10" height="10" rx="2" stroke="#EFE6DE" strokeWidth="1.8" />
       </svg>
     ),
     name: "Figma",

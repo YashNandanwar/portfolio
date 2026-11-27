@@ -27,7 +27,7 @@ export function Hero() {
   const textY = useTransform(scrollYProgress, [0, 1], [0, 120]);
   const photoY = useTransform(scrollYProgress, [0, 1], [0, 60]);
   const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
-
+  
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentRoleIndex((prev) => (prev + 1) % roles.length);

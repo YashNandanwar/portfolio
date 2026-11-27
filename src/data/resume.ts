@@ -64,7 +64,24 @@ export const resumeData = {
         "Engineered a 4-layer mitigation pipeline with <172ms response time.",
         "Simulated 68 req/sec peak loads using a 10-node Docker swarm.",
         "Implemented an Isolation Forest model achieving 91% precision and 94% detection."
-      ]
+      ],
+      github: "",
+      live: ""
+    },
+    {
+      name: "FILEGUARD AI",
+      tagline: "AI-Powered Smart File Security & Integrity Scanner",
+      period: "Nov 2026 - Present",
+      description: "A full-stack cybersecurity platform that performs multi-stage static file analysis to detect malware indicators, file corruption, suspicious binaries, and potential security threats before installation.",
+      technologies: ["Next.js 14", "TypeScript", "Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "ClamAV", "YARA", "VirusTotal API", "pefile", "ReportLab"],
+      features: [
+        "Engineered a 7-stage static analysis pipeline integrating ClamAV, YARA, PE binary inspection, and VirusTotal threat intelligence.",
+        "Implemented SHA-256/MD5 hashing, magic-byte verification, archive integrity checks, and ZIP-bomb and path traversal detection.",
+        "Developed an explainable 0–100 risk scoring engine with categorized threat assessments and actionable security recommendations.",
+        "Built persistent scan history, real-time security dashboards, and downloadable PDF audit reports with isolated, zero-execution file handling."
+      ],
+      github: "https://github.com/YashNandanwar/FILEGUARD-AI",
+      live: "https://fileguard-ai.vercel.app"
     },
     {
       name: "MORPH57",
@@ -77,7 +94,9 @@ export const resumeData = {
         "Architected 2 AI agents for job-description parsing and resume tailoring.",
         "Implemented 5+ professional templates with PDF export using React-PDF.",
         "Developed resume history management supporting 20+ tailored resumes, reducing rework time by 90%."
-      ]
+      ],
+      github: "",
+      live: ""
     }
   ],
   skills: {

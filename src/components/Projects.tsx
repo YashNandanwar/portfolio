@@ -68,14 +68,45 @@ export function Projects() {
                   </div>
 
                   <div className="flex gap-4">
-                    <button className="flex items-center gap-2 text-white hover:text-accent transition-colors font-medium text-sm sm:text-base">
-                      <GithubIcon size={20} />
-                      Code
-                    </button>
-                    <button className="flex items-center gap-2 text-white hover:text-accent transition-colors font-medium text-sm sm:text-base">
-                      <ExternalLink size={20} />
-                      Live Demo
-                    </button>
+                    {project.github ? (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 text-white hover:text-accent transition-colors font-medium text-sm sm:text-base"
+                      >
+                        <GithubIcon size={20} />
+                        Code
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        className="flex items-center gap-2 text-white/50 hover:text-white transition-colors font-medium text-sm sm:text-base cursor-default"
+                      >
+                        <GithubIcon size={20} />
+                        Code
+                      </button>
+                    )}
+
+                    {project.live ? (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 text-white hover:text-accent transition-colors font-medium text-sm sm:text-base"
+                      >
+                        <ExternalLink size={20} />
+                        Live Demo
+                      </a>
+                    ) : (
+                      <button
+                        type="button"
+                        className="flex items-center gap-2 text-white/50 hover:text-white transition-colors font-medium text-sm sm:text-base cursor-default"
+                      >
+                        <ExternalLink size={20} />
+                        Live Demo
+                      </button>
+                    )}
                   </div>
                 </div>
               </motion.div>
